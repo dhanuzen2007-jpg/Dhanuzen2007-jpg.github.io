@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DHANU ZEN EDITZ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07061a;--panel:#12102e;--ink:#f1efff;--dim:#aaa6cc;--cy:#22e4ff;--mg:#ff2fb3;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1}
+h1{font-size:clamp(3.6rem,17vw,9rem);font-weight:900;text-shadow:-3px 0 var(--cy),3px 0 var(--mg);animation:focus 1.2s ease-out both}
+h2{font-size:2.6rem;margin-bottom:20px}
+section,footer{max-width:820px;margin:auto;padding:56px 22px}
+.hero{min-height:86vh;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.tag{font:700 1.8rem "Big Shoulders Display",Impact,sans-serif;color:var(--cy);letter-spacing:.2em}
+.btn{display:inline-block;align-self:flex-start;padding:15px 24px;border-radius:6px;background:var(--mg);color:#0a0018;font-weight:600;text-decoration:none;box-shadow:0 0 24px #ff2fb388;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 38px #ff2fb3}
+.btn.alt{background:var(--cy);box-shadow:0 0 24px #22e4ff66}
+.timeline{position:relative;display:grid;grid-template-columns:3fr 2fr 4fr;gap:4px;margin-top:20px}
+.timeline i{height:34px;border-radius:4px;background:#2a2266}
+.timeline i:nth-child(2){background:#5a1d62}.timeline i:nth-child(3){background:#12495e}
+.timeline b{position:absolute;top:-8px;bottom:-8px;width:3px;background:var(--ink);box-shadow:0 0 12px var(--cy);animation:play 6s linear infinite}
+ul{list-style:none;padding:0}
+li{padding:16px 0;border-bottom:1px solid #322d63}
+li h3{font-size:1.6rem;color:var(--cy)}
+li p,.dim{color:var(--dim)}
+ol{padding-left:1.3em}ol li{border:0;padding:10px 0}ol li::marker{color:var(--mg);font-weight:600}
+.price{text-align:center;background:var(--panel);border-block:2px solid var(--mg);box-shadow:0 0 40px #ff2fb333}
+.price strong{display:block;font:900 clamp(4rem,20vw,8rem)/1 "Big Shoulders Display",Impact,sans-serif;text-shadow:0 0 28px var(--cy)}
+.work{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.work>*{aspect-ratio:16/9;display:grid;place-items:center;border:2px dashed #4a43a0;border-radius:8px;color:var(--dim);text-decoration:none}
+.work video{width:100%;border:2px solid var(--cy);background:#000}
+.work a{border:2px solid var(--cy);color:var(--ink);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.js .reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.js .reveal.on{opacity:1;transform:none}
+@keyframes play{from{left:0}to{left:100%}}
+@keyframes focus{from{opacity:0;filter:blur(14px);letter-spacing:.08em}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <h1>DHANU ZEN EDITZ</h1>
+  <p class="tag">BEST OUTPUT</p>
+  <p class="dim">Send your footage. Get back a finished video.</p>
+  <a class="btn" href="https://wa.me/94764028776" target="_blank" rel="noopener">Send Footage on WhatsApp</a>
+  <div class="timeline" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+</section>
+<section class="reveal">
+  <h2>Services</h2>
+  <ul>
+    <li><h3>Short and long videos</h3><p>Reels, TikToks, Shorts, events and YouTube videos.</p></li>
+    <li><h3>Colour correction</h3><p>Balanced, rich and cinematic colour.</p></li>
+    <li><h3>Music</h3><p>Music matched to your cuts and mood.</p></li>
+    <li><h3>Subtitles</h3><p>Clear, well-timed text on screen.</p></li>
+    <li><h3>Effects</h3><p>Transitions and visual effects.</p></li>
+  </ul>
+</section>
+<section class="reveal">
+  <h2>How it works</h2>
+  <ol>
+    <li><b>Send footage.</b> Share your clips on WhatsApp, or send a download link there.</li>
+    <li><b>We edit.</b> Tell us the style you want and we do the work.</li>
+    <li><b>Receive your video.</b> We send you the finished edit.</li>
+  </ol>
+</section>
+<section class="price reveal">
+  <h2>Price</h2>
+  <strong>Rs. 1000/=</strong>
+  <p>per edit</p>
+</section>
+<section class="reveal">
+  <h2>Sample work</h2>
+  <div class="work"><video controls playsinline preload="metadata" src="sample1.mp4#t=0.5"></video></div>
+</section>
+<footer class="reveal">
+  <h2>Contact</h2>
+  <p>WhatsApp or call: 0764028776</p>
+  <div class="row">
+    <a class="btn" href="https://wa.me/94764028776" target="_blank" rel="noopener">WhatsApp me</a>
+    <a class="btn alt" href="tel:+94764028776">Call now</a>
+  </div>
+</footer>
+<script>
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');o.unobserve(x.target)}})});
+  document.querySelectorAll('.reveal').forEach(function(s){o.observe(s)});
+}
+</script>
+</body>
+</html>
